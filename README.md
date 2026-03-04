@@ -1,4 +1,4 @@
-﻿# SAM3 Droplet Pipeline (Code + Final Results)
+# SAM3 Droplet Pipeline (Code + Final Results)
 
 This repository contains the improved SAM3 + CNN + SHAP droplet analysis pipeline and final output artifacts.
 
