@@ -3,7 +3,7 @@
 This repository contains the improved SAM3 + CNN + SHAP droplet analysis pipeline and final output artifacts.
 
 ## Included
-- `March1finalrun/march1_pipeline.py`
+- `March1finalrun/professional_sam3_droplet_pipeline.py`
   - Main end-to-end pipeline (candidate detection, SAM3 segmentation, CNN filtering, SHAP filtering, D32 outputs)
   - Precision-focused tuning and stricter geometric filtering
   - Individual accepted droplet crop export
@@ -28,7 +28,7 @@ From `March1finalrun/final_resultoutput/results/run_summary.json`:
 Recommended environment: conda env `pytorchgpu`.
 
 ```powershell
-conda run -n pytorchgpu python March1finalrun/march1_pipeline.py
+conda run -n pytorchgpu python March1finalrun/professional_sam3_droplet_pipeline.py
 ```
 
 ## Notes
