@@ -1,5 +1,0 @@
-{
-  "shap_threshold": 0.000977068157820886,
-  "shap_calibrated_prob_threshold": 0.02809791825711727,
-  "rule": "SHAP calibrated on sample set; full inference uses prob threshold calibrated by SHAP"
-}

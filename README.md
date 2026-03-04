@@ -14,7 +14,7 @@ This repository contains the improved SAM3 + CNN + SHAP droplet analysis pipelin
 - `sam3/sam3/model/sam3_image.py`
   - Local compatibility patches used for running in this environment
 - `March1finalrun/final_resultoutput/`
-  - Final run artifacts (results tables, visual outputs, model outputs)
+  - Final best result artifacts (consolidated result tables only)
 
 ## Final Result Summary
 From `March1finalrun/final_resultoutput/results/run_summary.json`:
