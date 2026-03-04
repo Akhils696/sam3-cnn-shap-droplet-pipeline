@@ -1,0 +1,30 @@
+﻿# Ignore heavy local data and caches
+.cache/
+.lightning_studio/
+.vscode/
+AkhilGanapathyDataset/
+DROPLET_ANALYSIS_OUTPUTS/
+SHAP_OUTPUTS/
+20-12-2024_Atomiser_Srinivas_Sir/
+20-12-2024_SAM3_Enhanced_Pipeline/
+Final_to_Srinivas_Sir/
+Finaloutput1-code with seperatde/
+SaturdayTrail/
+Tuesdayfinetunedusingqoder/
+old/
+output*/
+previous/
+saturday trail output/
+saturday trial output/
+testclass2/
+
+# Generated runs (keep only canonical final output folder)
+March1finalrun/run_*/
+
+# Python/cache
+**/__pycache__/
+*.pyc
+
+# Model checkpoints and archives
+*.pth
+*.zip

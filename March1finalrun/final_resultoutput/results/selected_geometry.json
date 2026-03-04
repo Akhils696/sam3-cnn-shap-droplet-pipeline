@@ -1,0 +1,6 @@
+{
+  "min_area": 16.0,
+  "min_circularity": 0.1,
+  "sam_score": 0.03,
+  "mean_kept_masks": 113.45833333333333
+}

@@ -1,0 +1,17 @@
+{
+  "run_dir": "C:\\Users\\Akhil's-OMEN\\Desktop\\Fluids\\Sam3 model Training\\March1finalrun\\run_20260303_071016",
+  "dataset": "C:\\Users\\Akhil's-OMEN\\Desktop\\Fluids\\Sam3 model Training\\AkhilGanapathyDataset",
+  "device": "cuda",
+  "selected_geom": {
+    "min_area": 16.0,
+    "min_circularity": 0.1,
+    "sam_score": 0.03
+  },
+  "selected_cnn_prob_threshold": 0.7999999999999998,
+  "selected_shap_threshold": 0.000977068157820886,
+  "selected_shap_calibrated_prob_threshold": 0.02809791825711727,
+  "images": 1200,
+  "droplets": 41218,
+  "classes": 24,
+  "overall_mean_smd": 15.76123988288306
+}
